@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sahîh Mouslim</title>
+<meta name="description" content="Les hadiths de Sahîh Mouslim en français, classés par thème, à lire et à apprendre.">
+<meta name="theme-color" content="#1B2B40">
+<meta name="color-scheme" content="dark light">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mouslim">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="icone-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icone-192.png">
+<link rel="preload" href="cormorant-garamond-400-italique.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="eb-garamond-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="nuit">
+<div id="ciel" aria-hidden="true"></div>
+<div id="alerte" hidden></div>
+
+<main>
+
+<!-- ============================== ACCUEIL ============================== -->
+<section class="vue v-accueil" id="v-themes" hidden>
+  <div class="hero">
+    <div class="outils">
+      <button class="rond btn-theme" type="button" aria-label="Changer de fond"></button>
+    </div>
+    <div class="lueur"></div>
+    <svg class="scintille" viewBox="0 0 100 60" aria-hidden="true">
+      <g fill="currentColor">
+        <path d="M15 12 L16 15.100 L19.100 16.100 L16 17.100 L15 20.200 L14 17.100 L10.900 16.100 L14 15.100 Z" opacity=".5"/>
+        <path d="M84 21 L84.800 23.400 L87.200 24.200 L84.800 25 L84 27.400 L83.200 25 L80.800 24.200 L83.200 23.400 Z" opacity=".45"/>
+        <path d="M71 7 L71.600 8.800 L73.400 9.400 L71.600 10 L71 11.800 L70.400 10 L68.600 9.400 L70.400 8.800 Z" opacity=".4"/>
+        <path d="M27 31 L27.500 32.500 L29 33 L27.500 33.500 L27 35 L26.500 33.500 L25 33 L26.500 32.500 Z" opacity=".35"/>
+      </g>
+    </svg>
+
+    <!-- l'arche et la lampe suspendue -->
+    <svg class="arche" viewBox="0 0 360 360" aria-hidden="true">
+      <defs>
+        <linearGradient id="gArche" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#F0DDA0" stop-opacity=".9"/>
+          <stop offset=".5" stop-color="#C9A227" stop-opacity=".42"/>
+          <stop offset="1" stop-color="#C9A227" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="gArcheClair" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#8A6C10" stop-opacity=".95"/>
+          <stop offset=".55" stop-color="#96751A" stop-opacity=".5"/>
+          <stop offset="1" stop-color="#96751A" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="gHalo">
+          <stop offset="0" stop-color="#FFE7A8" stop-opacity=".62"/>
+          <stop offset=".34" stop-color="#F3C869" stop-opacity=".24"/>
+          <stop offset="1" stop-color="#E3A94A" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="gLampe" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#FFF3CC" stop-opacity=".34"/>
+          <stop offset=".55" stop-color="#FFDf94" stop-opacity=".82"/>
+          <stop offset="1" stop-color="#D9A540" stop-opacity=".5"/>
+        </linearGradient>
+      </defs>
+      <path class="fond" d="M16 360 L16 138 C16 100 44 74 78 58 C108 45 152 30 180 6 C208 30 252 45 282 58 C316 74 344 100 344 138 L344 360 Z"/>
+      <path class="trait" d="M16 360 L16 138 C16 100 44 74 78 58 C108 45 152 30 180 6 C208 30 252 45 282 58 C316 74 344 100 344 138 L344 360"/>
+      <path class="trait fin" d="M30 360 L30 140 C30 106 56 82 88 68 C116 56 156 42 180 22 C204 42 244 56 272 68 C304 82 330 106 330 140 L330 360"/>
+      <g class="lampe">
+        <circle class="halo" cx="180" cy="78" r="74"/>
+        <path d="M180 22 V38"/>
+        <circle cx="180" cy="40.500" r="2.500"/>
+        <path d="M178.500 42.500 166 57 M181.500 42.500 194 57 M180 43 V57"/>
+        <path class="corps" d="M163 57 H197 C195.500 64 190 67.500 187 71 C198 74.500 200.500 90 187.500 97 H172.500 C159.500 90 162 74.500 173 71 C170 67.500 164.500 64 163 57 Z"/>
+        <path class="deco" d="M173 71 H187 M164.800 80.500 C172 84.500 188 84.500 195.200 80.500 M165 87.500 C172 91.500 188 91.500 195 87.500 M180 74.500 L182.200 78 L180 81.500 L177.800 78 Z"/>
+        <path d="M174.500 97 L171.500 103.500 H188.500 L185.500 97 M180 103.500 V108"/>
+        <circle cx="180" cy="110" r="1.800"/>
+      </g>
+    </svg>
+
+    <!-- Médine au lever du jour -->
+    <svg class="medine" viewBox="0 0 1600 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="gDome" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#4A9A78"/>
+          <stop offset=".45" stop-color="#2F6B52"/>
+          <stop offset="1" stop-color="#123528"/>
+        </linearGradient>
+        <g id="minaret">
+          <path d="M-8 158 V112 H-11 V107 H-6.500 V76 H-9 V71 H-4.500 V50 C-5.500 43 -2 41 0 34 C2 41 5.500 43 4.500 50 V71 H9 V76 H6.500 V107 H11 V112 H8 V158 Z"/>
+        </g>
+        <g id="croissant"><path d="M2.400 -3.600 A3.700 3.700 0 1 0 2.400 3.600"/></g>
+        <g id="palmier">
+          <path d="M0 158 C1.500 146 1 136 -1 126"/>
+          <path d="M-1 126 C-8 121 -12 121 -16 125 M-1 126 C-6 117 -11 114 -17 115 M-1 126 C-2 116 -4 111 -9 108 M-1 126 C2 116 6 112 11 111 M-1 126 C5 119 10 118 15 121 M-1 126 C4 123 8 125 11 130"/>
+        </g>
+      </defs>
+      <!-- le mont Uhud, au loin -->
+      <path class="mont" d="M0 170 V128 C70 104 130 116 190 100 C260 82 320 96 380 92 C450 88 500 108 560 114 C640 122 700 128 800 128 C900 128 960 122 1040 112 C1110 103 1160 84 1230 88 C1300 92 1340 78 1410 94 C1480 110 1540 106 1600 122 V170 Z"/>
+      <!-- la ville -->
+      <g class="loin">
+        <path d="M0 170 V146 H60 V138 H96 V146 H150 V134 H186 V144 H238 V136 H280 V146 H330 V132 H372 V144 H430 V136 H474 V142 H520 V130 H556 V140 H600 V132 H636 V142 H964 V132 H1000 V140 H1044 V130 H1080 V142 H1126 V136 H1170 V144 H1228 V132 H1270 V146 H1320 V136 H1362 V144 H1414 V134 H1450 V146 H1504 V138 H1540 V146 H1600 V170 Z"/>
+        <path d="M336 132 C336 122 351 122 351 114 C351 122 366 122 366 132 Z M1234 132 C1234 122 1249 122 1249 114 C1249 122 1264 122 1264 132 Z M528 130 C528 122 538 121 538 114 C538 121 548 122 548 130 Z M1052 130 C1052 122 1062 121 1062 114 C1062 121 1072 122 1072 130 Z"/>
+        <use href="#minaret" transform="translate(604 22) scale(.86)"/>
+        <use href="#minaret" transform="translate(996 22) scale(.86)"/>
+        <use href="#minaret" transform="translate(452 40) scale(.75)"/>
+        <use href="#minaret" transform="translate(1148 40) scale(.75)"/>
+      </g>
+      <!-- palmeraies -->
+      <g class="palme">
+        <use href="#palmier" transform="translate(570 0)"/><use href="#palmier" transform="translate(548 26) scale(.84)"/>
+        <use href="#palmier" transform="translate(1030 0)"/><use href="#palmier" transform="translate(1054 26) scale(.84)"/>
+        <use href="#palmier" transform="translate(396 12) scale(.93)"/><use href="#palmier" transform="translate(420 32) scale(.8)"/>
+        <use href="#palmier" transform="translate(1204 12) scale(.93)"/><use href="#palmier" transform="translate(1180 32) scale(.8)"/>
+        <use href="#palmier" transform="translate(214 20) scale(.88)"/><use href="#palmier" transform="translate(120 28) scale(.83)"/>
+        <use href="#palmier" transform="translate(1386 20) scale(.88)"/><use href="#palmier" transform="translate(1480 28) scale(.83)"/>
+        <use href="#palmier" transform="translate(620 34) scale(.78)"/><use href="#palmier" transform="translate(980 34) scale(.78)"/>
+      </g>
+      <!-- la mosquée -->
+      <path class="creneaux" d="M651 121 H949"/>
+      <g class="sil">
+        <path d="M650 158 V122 H950 V158 Z"/>
+        <path d="M694 122 C694 112 705 111 706 103 C707 111 718 112 718 122 Z M728 122 C728 112 739 111 740 103 C741 111 752 112 752 122 Z M848 122 C848 112 859 111 860 103 C861 111 872 112 872 122 Z M882 122 C882 112 893 111 894 103 C895 111 906 112 906 122 Z"/>
+        <path d="M770 124 V104 H830 V124 Z"/>
+        <use href="#minaret" transform="translate(670 0)"/>
+        <use href="#minaret" transform="translate(930 0)"/>
+        <path d="M0 170 V158 H1600 V170 Z"/>
+      </g>
+      <path class="dome" d="M766 105 C760 83 776 68 800 58 C824 68 840 83 834 105 Z"/>
+      <path class="cote" d="M800 58 C786 70 780 86 783 105 M800 58 C814 70 820 86 817 105 M800 58 V105"/>
+      <g class="fil">
+        <path d="M800 58 V43 M670 34 V27 M930 34 V27"/>
+        <use href="#croissant" transform="translate(800 38.500) rotate(-62)"/>
+        <use href="#croissant" transform="translate(670 23.500) rotate(-62) scale(.8)"/>
+        <use href="#croissant" transform="translate(930 23.500) rotate(-62) scale(.8)"/>
+      </g>
+      <g class="baies">
+        <path id="baie" d="M688 152 V143 C688 139 691 138 692.500 135 C694 138 697 139 697 143 V152 Z"/>
+        <use href="#baie" x="20"/><use href="#baie" x="40"/><use href="#baie" x="60"/><use href="#baie" x="83"/><use href="#baie" x="103"/><use href="#baie" x="123"/><use href="#baie" x="146"/><use href="#baie" x="166"/><use href="#baie" x="186"/><use href="#baie" x="206"/><use href="#baie" x="226"/>
+      </g>
+    </svg>
+    <div class="brume"></div>
+
+    <h1 class="titre-appli">Sahîh Mouslim</h1>
+    <div class="filet" aria-hidden="true"><i></i><b></b><i></i></div>
+    <p class="sous-titre">Par l’Imâm Mouslim</p>
+    <p class="basmala" lang="ar" dir="rtl">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+  </div>
+
+  <div class="bandeau">
+    <div class="jour" id="jour"></div>
+    <div class="cote">
+      <div id="reprendre"></div>
+      <button class="compte" id="compte" type="button"></button>
+    </div>
+  </div>
+
+  <div class="separateur">
+    <i></i><svg class="quat" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1 C9.500 4 12 6.500 15 8 C12 9.500 9.500 12 8 15 C6.500 12 4 9.500 1 8 C4 6.500 6.500 4 8 1 Z"/></svg>
+    <h2>Thèmes</h2>
+    <svg class="quat" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1 C9.500 4 12 6.500 15 8 C12 9.500 9.500 12 8 15 C6.500 12 4 9.500 1 8 C4 6.500 6.500 4 8 1 Z"/></svg><i></i>
+  </div>
+  <div class="liste" id="liste-themes"></div>
+  <div class="bas"><button class="bouton simple" type="button" id="btn-apropos">À propos de cette application</button></div>
+</section>
+
+<!-- ============================== UN THÈME ============================== -->
+<section class="vue v-theme" id="v-lecture" hidden>
+  <div class="barre">
+    <a class="rond" href="#themes" aria-label="Revenir aux thèmes"><svg viewBox="0 0 24 24"><path d="M14.500 5 7.500 12l7 7"/></svg></a>
+    <div class="repere"><b id="repere-theme"></b><small id="repere-chapitre"></small></div>
+    <button class="rond btn-plan" type="button" id="btn-plan" aria-label="Chapitres du thème"><svg viewBox="0 0 24 24"><path d="M9 6.500h11M9 12h11M9 17.500h11"/><path d="M4.600 6.500h.01M4.600 12h.01M4.600 17.500h.01" stroke-width="2.600"/></svg></button>
+    <button class="rond aa btn-aa" type="button" aria-expanded="false" aria-label="Taille du texte et fond">Aa</button>
+    <span class="fil" id="fil"></span>
+  </div>
+  <header class="theme-tete" id="theme-tete"></header>
+  <div class="lecture">
+    <aside class="plan-fixe" aria-label="Chapitres"><div class="plan" id="plan-fixe"></div></aside>
+    <div id="corps-theme"></div>
+  </div>
+</section>
+
+<!-- ============================== AVANT-PROPOS, ANNEXE ============================== -->
+<section class="vue" id="v-texte" hidden>
+  <div class="barre">
+    <a class="rond" href="#themes" aria-label="Revenir aux thèmes"><svg viewBox="0 0 24 24"><path d="M14.500 5 7.500 12l7 7"/></svg></a>
+    <div class="repere"><b id="texte-titre"></b></div>
+    <button class="rond aa btn-aa" type="button" aria-expanded="false" aria-label="Taille du texte et fond">Aa</button>
+  </div>
+  <article class="face prose"><div class="texte" id="texte-corps"></div></article>
+</section>
+
+<!-- ============================== CARTES ============================== -->
+<section class="vue v-cartes" id="v-cartes" hidden>
+  <button class="jeu" id="btn-jeu" type="button"></button>
+  <div id="zone-carte" style="width:100%">
+    <div id="scene" role="button" tabindex="0" aria-label="Carte : toucher pour la retourner">
+      <div id="carte" class="anime">
+        <div class="face" id="recto">
+          <div class="tete"><span class="cap" id="r-gauche"></span><span class="cap" id="r-droite"></span></div>
+          <div class="corps"><div class="bloc"><p class="question" id="r-question"></p><p class="qui" id="r-qui"></p></div></div>
+          <div class="pied" id="r-sceau"></div>
+        </div>
+        <div class="face" id="verso">
+          <div class="tete"><span class="cap" id="v-gauche"></span><span class="cap" id="v-droite"></span></div>
+          <div class="corps"><div class="bloc"><div class="texte" id="v-corps"></div><p class="lacune" id="v-lacune" hidden>Ce texte est déjà incomplet dans le PDF.</p></div></div>
+          <div class="pied" id="v-sceau"></div>
+        </div>
+      </div>
+    </div>
+    <div class="commandes">
+      <button class="rond" id="prec" type="button" aria-label="Carte précédente"><svg viewBox="0 0 24 24"><path d="M14.500 5 7.500 12l7 7"/></svg></button>
+      <button class="geste favori" id="c-favori" type="button" aria-pressed="false" aria-label="Favori"></button>
+      <button class="geste appris" id="c-appris" type="button" aria-pressed="false"></button>
+      <button class="rond" id="suiv" type="button" aria-label="Carte suivante"><svg viewBox="0 0 24 24"><path d="M9.500 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="avancee"><input type="range" id="curseur" min="0" max="0" value="0" aria-label="Avancer dans les cartes"><p id="position"></p></div>
+  </div>
+  <div class="vide" id="jeu-vide" hidden></div>
+</section>
+
+<!-- ============================== RECHERCHE ============================== -->
+<section class="vue" id="v-recherche" hidden>
+  <div class="recherche">
+    <label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg>
+      <input id="champ" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" placeholder="Un mot, un nom, un numéro" aria-label="Chercher dans les hadiths">
+      <button class="rond" id="effacer" type="button" aria-label="Effacer" hidden><svg viewBox="0 0 24 24"><path d="M6.500 6.500l11 11M17.500 6.500l-11 11"/></svg></button></label>
+  </div>
+  <p id="bilan-recherche" role="status"></p>
+  <div id="resultats"></div>
+</section>
+
+<!-- ============================== MES HADITHS ============================== -->
+<section class="vue" id="v-carnet" hidden>
+  <header class="entete-vue"><h1>Mes hadiths</h1><div class="filet" aria-hidden="true"><i></i><b></b><i></i></div></header>
+  <div class="face total" id="total"></div>
+  <div class="segments" role="group" aria-label="Liste affichée">
+    <button type="button" id="seg-su" aria-pressed="true">Appris</button>
+    <button type="button" id="seg-fav" aria-pressed="false">Favoris</button>
+  </div>
+  <div id="liste-carnet"></div>
+  <div class="bas"><button class="bouton" type="button" id="btn-sauvegarde">Sauvegarder ou restaurer</button></div>
+</section>
+
+</main>
+
+<!-- ============================== BARRE DU BAS ============================== -->
+<nav class="onglets" id="onglets" aria-label="Navigation">
+  <a href="#themes" data-vue="themes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="t" x="6" y="6" width="12" height="12"/><path d="M12 3.500 20.500 12 12 20.500 3.500 12Z"/></svg>Thèmes</a>
+  <a href="#cartes" data-vue="cartes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="t" x="4" y="7.500" width="11.500" height="13" rx="2"/><path d="M8.500 4.800 18 3.500a2 2 0 0 1 2.200 1.700l1.300 9.500a2 2 0 0 1-1.700 2.200l-1.300.2"/></svg>Cartes</a>
+  <a href="#recherche" data-vue="recherche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="t" cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg>Recherche</a>
+  <a href="#carnet" data-vue="carnet"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="t" d="M6 3.500h12v17l-6-4.500-6 4.500z"/></svg>Mes hadiths</a>
+</nav>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="maj" role="status" hidden><span>Nouvelle version prête</span><button class="bouton" type="button" id="maj-ok">Recharger</button></div>
+
+<script src="icones.js"></script>
+<script src="hadiths.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
