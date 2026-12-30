@@ -9,6 +9,7 @@ Application web de lecture et de mémorisation : 55 thèmes, 961 chapitres, 1 70
 3. « Add file », puis « Upload files » : sélectionne tous les fichiers, puis « Commit changes ».
 4. « Settings », « Pages » : choisis « Deploy from a branch », la branche `main`, le dossier `/ (root)`, puis « Save ».
 5. Une ou deux minutes plus tard, l'application est sur `https://twal89.github.io/sahih-mouslim/`.
+6.
 
 ### Avec une adresse à toi (facultatif)
 
